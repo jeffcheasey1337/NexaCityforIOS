@@ -1,0 +1,22 @@
+name: NexaCity
+options:
+  bundleIdPrefix: com.nexacity
+  deploymentTarget:
+    iOS: "16.0"
+settings:
+  SWIFT_VERSION: "5.9"
+targets:
+  NexaCity:
+    type: application
+    platform: iOS
+    sources:
+      - path: NexaCity
+    settings:
+      PRODUCT_BUNDLE_IDENTIFIER: com.nexacity.app
+      MARKETING_VERSION: "1.0.0"
+      INFOPLIST_FILE: NexaCity/Info.plist
+      DEVELOPMENT_TEAM: ""
+      SWIFT_VERSION: "5.9"
+    preBuildScripts:
+      - name: Check Pods
+        script: echo "Pods integrated"

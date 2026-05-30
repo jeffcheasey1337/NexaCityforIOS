@@ -1,0 +1,24 @@
+PODS:
+  - Alamofire (5.11.2)
+  - KeychainSwift (20.0.0)
+  - Kingfisher (7.12.0)
+
+DEPENDENCIES:
+  - Alamofire (~> 5.8)
+  - KeychainSwift (~> 20.0)
+  - Kingfisher (~> 7.0)
+
+SPEC REPOS:
+  trunk:
+    - Alamofire
+    - KeychainSwift
+    - Kingfisher
+
+SPEC CHECKSUMS:
+  Alamofire: 400275dd1c6d87d95a041861d2a59da4b520a203
+  KeychainSwift: 0ce6a4d13f7228054d1a71bb1b500448fb2ab837
+  Kingfisher: 53a10ea35051a436b5fb626ca2dd8f3144d755e9
+
+PODFILE CHECKSUM: cd64295c17238f3174a219cae55a93c26b6a4dd5
+
+COCOAPODS: 1.16.2

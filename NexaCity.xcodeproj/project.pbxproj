@@ -1,0 +1,663 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2193BA89DD36ADE392C4995F /* RentalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D63CCEE9DE4384BE1D4D579B /* RentalView.swift */; };
+		21BE9F3AE9C970A163F3107C /* NexaCityApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A12B22DD627197AF2F08A50 /* NexaCityApp.swift */; };
+		6C9C2B2E51EF6AE686CB7EE5 /* Pods_NexaCity.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 06BDEDDE24BDA65F65CA9FF9 /* Pods_NexaCity.framework */; };
+		6E8EB64B0609EC9DA78C5AC3 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = D07FF27646AE53FFFF822D59 /* SessionManager.swift */; };
+		7555BE52B38F41743D887F96 /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3AFFA61A81941D8D2C88327 /* CartView.swift */; };
+		770A1FD2F1AD5FEB2662EE27 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAD836ABBD9760F4E5C37EB7 /* HomeView.swift */; };
+		79DA40152952999DBA8824DA /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B78F1F71E12B8CA49DAD0C6 /* Models.swift */; };
+		983D51F0B642D7088B0A6F4F /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75C75A37CC0930D3A39DF9FB /* MainTabView.swift */; };
+		B4DFB2F606D3382C6E4C2490 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC267732D55B6AD731B20931 /* NetworkService.swift */; };
+		B6E8E353C3C50127C8335241 /* FoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = DCBF74BAE3262066A9F066C0 /* FoodView.swift */; };
+		CC762508E995D50ED3D65606 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1D8ACCEBA49FED08A2C6911 /* ProfileView.swift */; };
+		CE52712D2FAFA65D00908274 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271182FAFA65D00908274 /* AuthViewModel.swift */; };
+		CE52712E2FAFA65D00908274 /* FoodView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE52711A2FAFA65D00908274 /* FoodView.swift */; };
+		CE52712F2FAFA65D00908274 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271212FAFA65D00908274 /* NetworkService.swift */; };
+		CE5271302FAFA65D00908274 /* NexaCityApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271242FAFA65D00908274 /* NexaCityApp.swift */; };
+		CE5271312FAFA65D00908274 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE52711D2FAFA65D00908274 /* LoginView.swift */; };
+		CE5271322FAFA65D00908274 /* CartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271192FAFA65D00908274 /* CartView.swift */; };
+		CE5271332FAFA65D00908274 /* TaxiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE52712A2FAFA65D00908274 /* TaxiView.swift */; };
+		CE5271342FAFA65D00908274 /* RentalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271272FAFA65D00908274 /* RentalView.swift */; };
+		CE5271352FAFA65D00908274 /* NewsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271232FAFA65D00908274 /* NewsView.swift */; };
+		CE5271362FAFA65D00908274 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271292FAFA65D00908274 /* SettingsView.swift */; };
+		CE5271372FAFA65D00908274 /* MarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE52711F2FAFA65D00908274 /* MarketView.swift */; };
+		CE5271382FAFA65D00908274 /* SessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271282FAFA65D00908274 /* SessionManager.swift */; };
+		CE5271392FAFA65D00908274 /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE52712B2FAFA65D00908274 /* ThemeManager.swift */; };
+		CE52713A2FAFA65D00908274 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE52711E2FAFA65D00908274 /* MainTabView.swift */; };
+		CE52713B2FAFA65D00908274 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271202FAFA65D00908274 /* Models.swift */; };
+		CE52713C2FAFA65D00908274 /* RegisterConfirmView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271262FAFA65D00908274 /* RegisterConfirmView.swift */; };
+		CE52713D2FAFA65D00908274 /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE5271252FAFA65D00908274 /* ProfileView.swift */; };
+		CE52713E2FAFA65D00908274 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CE52711B2FAFA65D00908274 /* HomeView.swift */; };
+		CE9AB71AF572741C2F01079D /* MarketView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6A5C8C851BDEB392F6FBA83 /* MarketView.swift */; };
+		D09F68559802209DFE9071E9 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3FD238256974A04F47F298B /* LoginView.swift */; };
+		E2000C56E8C532930E8FCD03 /* ThemeManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = DF0E84BA941D86E1DE243525 /* ThemeManager.swift */; };
+		E36406A0E75EBB5076D978C8 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70001210FD597CF965DC2113 /* SettingsView.swift */; };
+		F74CB7C141D6C53AEA2ED972 /* AuthViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C86AA1C0FC1E4A0643EC9186 /* AuthViewModel.swift */; };
+		FB3085B5016FEF7003C87F27 /* TaxiView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 878BC2205A9D384F3BB9B198 /* TaxiView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		06BDEDDE24BDA65F65CA9FF9 /* Pods_NexaCity.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_NexaCity.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		1A12B22DD627197AF2F08A50 /* NexaCityApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NexaCityApp.swift; sourceTree = "<group>"; };
+		2B78F1F71E12B8CA49DAD0C6 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		38FA3BC30C66E28D1E47AE6F /* Pods-NexaCity.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NexaCity.release.xcconfig"; path = "Target Support Files/Pods-NexaCity/Pods-NexaCity.release.xcconfig"; sourceTree = "<group>"; };
+		70001210FD597CF965DC2113 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		75C75A37CC0930D3A39DF9FB /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		878BC2205A9D384F3BB9B198 /* TaxiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxiView.swift; sourceTree = "<group>"; };
+		AB4516A0A1DC80CCEC724C53 /* NexaCity.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NexaCity.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AC267732D55B6AD731B20931 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		B6A5C8C851BDEB392F6FBA83 /* MarketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketView.swift; sourceTree = "<group>"; };
+		C3FD238256974A04F47F298B /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		C86AA1C0FC1E4A0643EC9186 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		CE5271182FAFA65D00908274 /* AuthViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthViewModel.swift; sourceTree = "<group>"; };
+		CE5271192FAFA65D00908274 /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		CE52711A2FAFA65D00908274 /* FoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodView.swift; sourceTree = "<group>"; };
+		CE52711B2FAFA65D00908274 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		CE52711C2FAFA65D00908274 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CE52711D2FAFA65D00908274 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		CE52711E2FAFA65D00908274 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		CE52711F2FAFA65D00908274 /* MarketView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarketView.swift; sourceTree = "<group>"; };
+		CE5271202FAFA65D00908274 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		CE5271212FAFA65D00908274 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		CE5271222FAFA65D00908274 /* news.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = news.json; sourceTree = "<group>"; };
+		CE5271232FAFA65D00908274 /* NewsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NewsView.swift; sourceTree = "<group>"; };
+		CE5271242FAFA65D00908274 /* NexaCityApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NexaCityApp.swift; sourceTree = "<group>"; };
+		CE5271252FAFA65D00908274 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		CE5271262FAFA65D00908274 /* RegisterConfirmView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegisterConfirmView.swift; sourceTree = "<group>"; };
+		CE5271272FAFA65D00908274 /* RentalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentalView.swift; sourceTree = "<group>"; };
+		CE5271282FAFA65D00908274 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		CE5271292FAFA65D00908274 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		CE52712A2FAFA65D00908274 /* TaxiView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TaxiView.swift; sourceTree = "<group>"; };
+		CE52712B2FAFA65D00908274 /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		D07FF27646AE53FFFF822D59 /* SessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionManager.swift; sourceTree = "<group>"; };
+		D63CCEE9DE4384BE1D4D579B /* RentalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RentalView.swift; sourceTree = "<group>"; };
+		DCBF74BAE3262066A9F066C0 /* FoodView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FoodView.swift; sourceTree = "<group>"; };
+		DF0E84BA941D86E1DE243525 /* ThemeManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ThemeManager.swift; sourceTree = "<group>"; };
+		ECE51E9A12B5C90339277CC5 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		F1D8ACCEBA49FED08A2C6911 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		F3AFFA61A81941D8D2C88327 /* CartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CartView.swift; sourceTree = "<group>"; };
+		F99EB03EBBEEDD327558C0EC /* Pods-NexaCity.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-NexaCity.debug.xcconfig"; path = "Target Support Files/Pods-NexaCity/Pods-NexaCity.debug.xcconfig"; sourceTree = "<group>"; };
+		FAD836ABBD9760F4E5C37EB7 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		85853A1ACF9D4F79BBF8E3F1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6C9C2B2E51EF6AE686CB7EE5 /* Pods_NexaCity.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		50DB0E17042C019C92AF7135 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				06BDEDDE24BDA65F65CA9FF9 /* Pods_NexaCity.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		536FFA3E1CA8BE576A122990 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AB4516A0A1DC80CCEC724C53 /* NexaCity.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BDD43A1E37F8DC019E2449BB = {
+			isa = PBXGroup;
+			children = (
+				CE52712C2FAFA65D00908274 /* NexaCity */,
+				C719B376ACFE49A3F88BB7B1 /* NexaCity */,
+				536FFA3E1CA8BE576A122990 /* Products */,
+				EAD348AD40D60DBA24FF25B7 /* Pods */,
+				50DB0E17042C019C92AF7135 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		C719B376ACFE49A3F88BB7B1 /* NexaCity */ = {
+			isa = PBXGroup;
+			children = (
+				C86AA1C0FC1E4A0643EC9186 /* AuthViewModel.swift */,
+				F3AFFA61A81941D8D2C88327 /* CartView.swift */,
+				DCBF74BAE3262066A9F066C0 /* FoodView.swift */,
+				FAD836ABBD9760F4E5C37EB7 /* HomeView.swift */,
+				ECE51E9A12B5C90339277CC5 /* Info.plist */,
+				C3FD238256974A04F47F298B /* LoginView.swift */,
+				75C75A37CC0930D3A39DF9FB /* MainTabView.swift */,
+				B6A5C8C851BDEB392F6FBA83 /* MarketView.swift */,
+				2B78F1F71E12B8CA49DAD0C6 /* Models.swift */,
+				AC267732D55B6AD731B20931 /* NetworkService.swift */,
+				1A12B22DD627197AF2F08A50 /* NexaCityApp.swift */,
+				F1D8ACCEBA49FED08A2C6911 /* ProfileView.swift */,
+				D63CCEE9DE4384BE1D4D579B /* RentalView.swift */,
+				D07FF27646AE53FFFF822D59 /* SessionManager.swift */,
+				70001210FD597CF965DC2113 /* SettingsView.swift */,
+				878BC2205A9D384F3BB9B198 /* TaxiView.swift */,
+				DF0E84BA941D86E1DE243525 /* ThemeManager.swift */,
+			);
+			path = NexaCity;
+			sourceTree = "<group>";
+		};
+		CE5271092FAFA65D00908274 /* App */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		CE52710A2FAFA65D00908274 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		CE52710B2FAFA65D00908274 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		CE52710C2FAFA65D00908274 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		CE52710D2FAFA65D00908274 /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		CE52710E2FAFA65D00908274 /* Auth */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Auth;
+			sourceTree = "<group>";
+		};
+		CE52710F2FAFA65D00908274 /* Cart */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Cart;
+			sourceTree = "<group>";
+		};
+		CE5271102FAFA65D00908274 /* Food */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Food;
+			sourceTree = "<group>";
+		};
+		CE5271112FAFA65D00908274 /* Home */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		CE5271122FAFA65D00908274 /* Market */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Market;
+			sourceTree = "<group>";
+		};
+		CE5271132FAFA65D00908274 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		CE5271142FAFA65D00908274 /* Rental */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Rental;
+			sourceTree = "<group>";
+		};
+		CE5271152FAFA65D00908274 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		CE5271162FAFA65D00908274 /* Taxi */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Taxi;
+			sourceTree = "<group>";
+		};
+		CE5271172FAFA65D00908274 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				CE52710E2FAFA65D00908274 /* Auth */,
+				CE52710F2FAFA65D00908274 /* Cart */,
+				CE5271102FAFA65D00908274 /* Food */,
+				CE5271112FAFA65D00908274 /* Home */,
+				CE5271122FAFA65D00908274 /* Market */,
+				CE5271132FAFA65D00908274 /* Profile */,
+				CE5271142FAFA65D00908274 /* Rental */,
+				CE5271152FAFA65D00908274 /* Settings */,
+				CE5271162FAFA65D00908274 /* Taxi */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		CE52712C2FAFA65D00908274 /* NexaCity */ = {
+			isa = PBXGroup;
+			children = (
+				CE5271092FAFA65D00908274 /* App */,
+				CE52710A2FAFA65D00908274 /* Models */,
+				CE52710B2FAFA65D00908274 /* Resources */,
+				CE52710C2FAFA65D00908274 /* Services */,
+				CE52710D2FAFA65D00908274 /* Utils */,
+				CE5271172FAFA65D00908274 /* Views */,
+				CE5271182FAFA65D00908274 /* AuthViewModel.swift */,
+				CE5271192FAFA65D00908274 /* CartView.swift */,
+				CE52711A2FAFA65D00908274 /* FoodView.swift */,
+				CE52711B2FAFA65D00908274 /* HomeView.swift */,
+				CE52711C2FAFA65D00908274 /* Info.plist */,
+				CE52711D2FAFA65D00908274 /* LoginView.swift */,
+				CE52711E2FAFA65D00908274 /* MainTabView.swift */,
+				CE52711F2FAFA65D00908274 /* MarketView.swift */,
+				CE5271202FAFA65D00908274 /* Models.swift */,
+				CE5271212FAFA65D00908274 /* NetworkService.swift */,
+				CE5271222FAFA65D00908274 /* news.json */,
+				CE5271232FAFA65D00908274 /* NewsView.swift */,
+				CE5271242FAFA65D00908274 /* NexaCityApp.swift */,
+				CE5271252FAFA65D00908274 /* ProfileView.swift */,
+				CE5271262FAFA65D00908274 /* RegisterConfirmView.swift */,
+				CE5271272FAFA65D00908274 /* RentalView.swift */,
+				CE5271282FAFA65D00908274 /* SessionManager.swift */,
+				CE5271292FAFA65D00908274 /* SettingsView.swift */,
+				CE52712A2FAFA65D00908274 /* TaxiView.swift */,
+				CE52712B2FAFA65D00908274 /* ThemeManager.swift */,
+			);
+			path = NexaCity;
+			sourceTree = "<group>";
+		};
+		EAD348AD40D60DBA24FF25B7 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				F99EB03EBBEEDD327558C0EC /* Pods-NexaCity.debug.xcconfig */,
+				38FA3BC30C66E28D1E47AE6F /* Pods-NexaCity.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		91CE54E4B3CAB6EC281D23CC /* NexaCity */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A363C79B6DAA94E4A4619578 /* Build configuration list for PBXNativeTarget "NexaCity" */;
+			buildPhases = (
+				B4FA5E3D5B171CE64DF07C79 /* [CP] Check Pods Manifest.lock */,
+				9A51CE66AC54FDC7BAEB7EC3 /* Check Pods */,
+				AAE5B293F667D5A7BACC28D4 /* Sources */,
+				85853A1ACF9D4F79BBF8E3F1 /* Frameworks */,
+				9AEFC9B85AD0657AA9C7453C /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = NexaCity;
+			productName = NexaCity;
+			productReference = AB4516A0A1DC80CCEC724C53 /* NexaCity.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		DC83958B17CEBBC6D26F03D7 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2640;
+				TargetAttributes = {
+					91CE54E4B3CAB6EC281D23CC = {
+						DevelopmentTeam = "";
+					};
+				};
+			};
+			buildConfigurationList = F73C30E3E177FA3D19BDF7B9 /* Build configuration list for PBXProject "NexaCity" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = BDD43A1E37F8DC019E2449BB;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 536FFA3E1CA8BE576A122990 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				91CE54E4B3CAB6EC281D23CC /* NexaCity */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		9A51CE66AC54FDC7BAEB7EC3 /* Check Pods */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Check Pods";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "echo \"Pods integrated\"";
+		};
+		9AEFC9B85AD0657AA9C7453C /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-NexaCity/Pods-NexaCity-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-NexaCity/Pods-NexaCity-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-NexaCity/Pods-NexaCity-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		B4FA5E3D5B171CE64DF07C79 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-NexaCity-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		AAE5B293F667D5A7BACC28D4 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F74CB7C141D6C53AEA2ED972 /* AuthViewModel.swift in Sources */,
+				7555BE52B38F41743D887F96 /* CartView.swift in Sources */,
+				B6E8E353C3C50127C8335241 /* FoodView.swift in Sources */,
+				770A1FD2F1AD5FEB2662EE27 /* HomeView.swift in Sources */,
+				D09F68559802209DFE9071E9 /* LoginView.swift in Sources */,
+				983D51F0B642D7088B0A6F4F /* MainTabView.swift in Sources */,
+				CE9AB71AF572741C2F01079D /* MarketView.swift in Sources */,
+				CE52712D2FAFA65D00908274 /* AuthViewModel.swift in Sources */,
+				CE52712E2FAFA65D00908274 /* FoodView.swift in Sources */,
+				CE52712F2FAFA65D00908274 /* NetworkService.swift in Sources */,
+				CE5271302FAFA65D00908274 /* NexaCityApp.swift in Sources */,
+				CE5271312FAFA65D00908274 /* LoginView.swift in Sources */,
+				CE5271322FAFA65D00908274 /* CartView.swift in Sources */,
+				CE5271332FAFA65D00908274 /* TaxiView.swift in Sources */,
+				CE5271342FAFA65D00908274 /* RentalView.swift in Sources */,
+				CE5271352FAFA65D00908274 /* NewsView.swift in Sources */,
+				CE5271362FAFA65D00908274 /* SettingsView.swift in Sources */,
+				CE5271372FAFA65D00908274 /* MarketView.swift in Sources */,
+				CE5271382FAFA65D00908274 /* SessionManager.swift in Sources */,
+				CE5271392FAFA65D00908274 /* ThemeManager.swift in Sources */,
+				CE52713A2FAFA65D00908274 /* MainTabView.swift in Sources */,
+				CE52713B2FAFA65D00908274 /* Models.swift in Sources */,
+				CE52713C2FAFA65D00908274 /* RegisterConfirmView.swift in Sources */,
+				CE52713D2FAFA65D00908274 /* ProfileView.swift in Sources */,
+				CE52713E2FAFA65D00908274 /* HomeView.swift in Sources */,
+				79DA40152952999DBA8824DA /* Models.swift in Sources */,
+				B4DFB2F606D3382C6E4C2490 /* NetworkService.swift in Sources */,
+				21BE9F3AE9C970A163F3107C /* NexaCityApp.swift in Sources */,
+				CC762508E995D50ED3D65606 /* ProfileView.swift in Sources */,
+				2193BA89DD36ADE392C4995F /* RentalView.swift in Sources */,
+				6E8EB64B0609EC9DA78C5AC3 /* SessionManager.swift in Sources */,
+				E36406A0E75EBB5076D978C8 /* SettingsView.swift in Sources */,
+				FB3085B5016FEF7003C87F27 /* TaxiView.swift in Sources */,
+				E2000C56E8C532930E8FCD03 /* ThemeManager.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2CFEDF7E3F0F99ED61232D56 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F99EB03EBBEEDD327558C0EC /* Pods-NexaCity.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = NexaCity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexacity.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		98D07E58A7E9622C15D87BD8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 38FA3BC30C66E28D1E47AE6F /* Pods-NexaCity.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				INFOPLIST_FILE = NexaCity/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.nexacity.app;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		B5310F351799BE9718C6B7E2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		D7F4E6A74A637CCA98EE5BCC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A363C79B6DAA94E4A4619578 /* Build configuration list for PBXNativeTarget "NexaCity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2CFEDF7E3F0F99ED61232D56 /* Debug */,
+				98D07E58A7E9622C15D87BD8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		F73C30E3E177FA3D19BDF7B9 /* Build configuration list for PBXProject "NexaCity" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7F4E6A74A637CCA98EE5BCC /* Debug */,
+				B5310F351799BE9718C6B7E2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = DC83958B17CEBBC6D26F03D7 /* Project object */;
+}

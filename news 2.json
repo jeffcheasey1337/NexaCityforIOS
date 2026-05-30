@@ -1,0 +1,64 @@
+{
+  "news": [
+    {
+      "id": 1,
+      "title": "NexaCity launches new delivery zones",
+      "category": "Delivery",
+      "author": "NexaCity Team",
+      "date": "2026-05-01",
+      "summary": "We expanded delivery coverage to 12 new districts, bringing faster service to more customers.",
+      "imageUrl": "https://picsum.photos/seed/news1/400/200",
+      "readTimeMin": 3
+    },
+    {
+      "id": 2,
+      "title": "Electric taxi fleet now available",
+      "category": "Taxi",
+      "author": "Transport Dept",
+      "date": "2026-04-28",
+      "summary": "Our new electric taxi fleet is fully operational. Book an eco-friendly ride at no extra cost.",
+      "imageUrl": "https://picsum.photos/seed/news2/400/200",
+      "readTimeMin": 2
+    },
+    {
+      "id": 3,
+      "title": "Top 5 restaurants this week",
+      "category": "Food",
+      "author": "Food Editor",
+      "date": "2026-04-25",
+      "summary": "Discover the highest-rated restaurants in NexaCity this week. From sushi to burgers, something for everyone.",
+      "imageUrl": "https://picsum.photos/seed/news3/400/200",
+      "readTimeMin": 4
+    },
+    {
+      "id": 4,
+      "title": "Rental prices drop 15% in May",
+      "category": "Rental",
+      "author": "Real Estate",
+      "date": "2026-04-22",
+      "summary": "Average nightly rates have dropped by 15% across all property types in our catalogue.",
+      "imageUrl": "https://picsum.photos/seed/news4/400/200",
+      "readTimeMin": 3
+    },
+    {
+      "id": 5,
+      "title": "NexaCoins loyalty program update",
+      "category": "Promo",
+      "author": "Marketing",
+      "date": "2026-04-18",
+      "summary": "Earn double NexaCoins on all orders placed this weekend. Redeem for discounts on future purchases.",
+      "imageUrl": "https://picsum.photos/seed/news5/400/200",
+      "readTimeMin": 2
+    },
+    {
+      "id": 6,
+      "title": "iOS app gets major redesign",
+      "category": "Tech",
+      "author": "Dev Team",
+      "date": "2026-04-15",
+      "summary": "Our iOS app received a full visual overhaul with improved navigation, dark mode and faster load times.",
+      "imageUrl": "https://picsum.photos/seed/news6/400/200",
+      "readTimeMin": 5
+    }
+  ]
+}
